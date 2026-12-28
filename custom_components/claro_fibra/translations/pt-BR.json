@@ -1,0 +1,126 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Modem da Claro",
+        "description": "Use o login e a senha da página do modem, não os da Minha Claro. Entrar aqui encerra a página do modem, se ela estiver aberta.",
+        "data": {
+          "host": "Endereço do modem",
+          "username": "Login",
+          "password": "Senha"
+        }
+      },
+      "reconfigure": {
+        "title": "Modem da Claro",
+        "description": "Use o login e a senha da página do modem, não os da Minha Claro. Entrar aqui encerra a página do modem, se ela estiver aberta.",
+        "data": {
+          "host": "Endereço do modem",
+          "username": "Login",
+          "password": "Senha"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Entrar no modem de novo",
+        "description": "O modem recusou a senha guardada. Informe o login e a senha da página do modem.",
+        "data": {
+          "username": "Login",
+          "password": "Senha"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Login ou senha incorretos. Após 3 erros o modem bloqueia o acesso por algum tempo.",
+      "bloqueado": "O modem bloqueou o acesso por excesso de tentativas. Aguarde alguns minutos.",
+      "ocupado": "O modem recusou a entrada porque há outra sessão aberta. Saia da página do modem e tente de novo.",
+      "cannot_connect": "O modem não respondeu nesse endereço.",
+      "resposta_invalida": "O modem respondeu de um jeito inesperado. Veja o registro do Home Assistant."
+    },
+    "abort": {
+      "already_configured": "Este modem já está configurado.",
+      "outro_modem": "Este é outro modem. Adicione uma nova configuração.",
+      "reauth_successful": "Login atualizado.",
+      "reconfigure_successful": "Configuração atualizada."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "internet": {
+        "name": "Internet"
+      },
+      "registro": {
+        "name": "Registro na Claro"
+      },
+      "problema_fibra": {
+        "name": "Sinal da fibra"
+      },
+      "wifi_24": {
+        "name": "Wi-Fi 2,4 GHz"
+      },
+      "wifi_5": {
+        "name": "Wi-Fi 5 GHz"
+      },
+      "cgnat": {
+        "name": "CGNAT"
+      }
+    },
+    "sensor": {
+      "rx": {
+        "name": "Sinal recebido da fibra"
+      },
+      "tx": {
+        "name": "Sinal enviado à fibra"
+      },
+      "temperatura": {
+        "name": "Temperatura óptica"
+      },
+      "tensao": {
+        "name": "Tensão óptica"
+      },
+      "corrente": {
+        "name": "Corrente do laser"
+      },
+      "ipv4": {
+        "name": "IPv4 externo"
+      },
+      "ipv6": {
+        "name": "IPv6 externo"
+      },
+      "ligado_desde": {
+        "name": "Ligado desde"
+      },
+      "aparelhos": {
+        "name": "Aparelhos conectados"
+      },
+      "aparelhos_cabo": {
+        "name": "Aparelhos no cabo"
+      },
+      "aparelhos_24": {
+        "name": "Aparelhos no 2,4 GHz"
+      },
+      "aparelhos_5": {
+        "name": "Aparelhos no 5 GHz"
+      },
+      "coleta": {
+        "name": "Coleta",
+        "state": {
+          "ativa": "Ativa",
+          "pausada": "Pausada"
+        }
+      },
+      "sinal_aparelho": {
+        "name": "Sinal de {aparelho}"
+      }
+    }
+  },
+  "exceptions": {
+    "senha_recusada": {
+      "message": "O modem recusou o login ou a senha."
+    },
+    "falha_leitura": {
+      "message": "Falha ao ler o modem: {erro}"
+    },
+    "modem_ocupado": {
+      "message": "O modem está em uso ou bloqueou o login. Nova tentativa em 10 minutos."
+    }
+  }
+}

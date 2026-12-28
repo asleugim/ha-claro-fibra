@@ -1,0 +1,38 @@
+name: Relatar erro
+description: Algo falhou ao instalar, configurar ou ler o modem.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esta conversa é pública. Retire senhas, cookies, tokens, IPs, MACs, números de série e nomes de aparelhos.
+        Para falhas de segurança, siga o SECURITY.md e evite publicar os detalhes aqui.
+  - type: input
+    id: versoes
+    attributes:
+      label: Versões do Home Assistant e do Claro Fibra
+      placeholder: "Ex. 2026.12.3 e 1.0.3"
+    validations:
+      required: true
+  - type: input
+    id: modem
+    attributes:
+      label: Modelo e firmware do modem
+      placeholder: "Ex. HG8145X7b-10 e V5R025C00S178"
+    validations:
+      required: true
+  - type: dropdown
+    id: instalacao
+    attributes:
+      label: Método de instalação
+      options:
+        - HACS
+        - Cópia manual
+        - instalar.sh
+        - Outro
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: Como reproduzir
+      description: Descreva os passos, o resultado esperado e o que aconteceu. Inclua apenas a mensagem de erro revisada.
+    validations:
+      required: true

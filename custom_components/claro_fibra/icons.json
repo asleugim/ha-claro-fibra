@@ -1,0 +1,18 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "wifi_24": {"default": "mdi:wifi", "state": {"off": "mdi:wifi-off"}},
+      "wifi_5": {"default": "mdi:wifi", "state": {"off": "mdi:wifi-off"}},
+      "cgnat": {"default": "mdi:account-group"}
+    },
+    "sensor": {
+      "ipv4": {"default": "mdi:ip-network"},
+      "ipv6": {"default": "mdi:ip-network-outline"},
+      "aparelhos": {"default": "mdi:devices"},
+      "aparelhos_cabo": {"default": "mdi:ethernet"},
+      "aparelhos_24": {"default": "mdi:wifi"},
+      "aparelhos_5": {"default": "mdi:wifi"},
+      "coleta": {"default": "mdi:sync", "state": {"pausada": "mdi:pause-circle-outline"}}
+    }
+  }
+}

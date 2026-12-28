@@ -1,0 +1,126 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Claro modem",
+        "description": "Use the credentials of the modem page, not your Claro account. Signing in here ends any open session on the modem page.",
+        "data": {
+          "host": "Modem address",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reconfigure": {
+        "title": "Claro modem",
+        "description": "Use the credentials of the modem page, not your Claro account. Signing in here ends any open session on the modem page.",
+        "data": {
+          "host": "Modem address",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to the modem again",
+        "description": "The modem refused the stored password. Enter the credentials of the modem page.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong username or password. After 3 failures the modem locks sign-in for a while.",
+      "bloqueado": "The modem locked sign-in after too many attempts. Wait a few minutes.",
+      "ocupado": "The modem refused the sign-in because another session is open. Sign out of the modem page and try again.",
+      "cannot_connect": "The modem did not answer at this address.",
+      "resposta_invalida": "The modem sent an unexpected answer. Check the Home Assistant log."
+    },
+    "abort": {
+      "already_configured": "This modem is already configured.",
+      "outro_modem": "This is a different modem. Add a new configuration.",
+      "reauth_successful": "Credentials updated.",
+      "reconfigure_successful": "Configuration updated."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "internet": {
+        "name": "Internet"
+      },
+      "registro": {
+        "name": "Claro registration"
+      },
+      "problema_fibra": {
+        "name": "Fiber signal"
+      },
+      "wifi_24": {
+        "name": "Wi-Fi 2.4 GHz"
+      },
+      "wifi_5": {
+        "name": "Wi-Fi 5 GHz"
+      },
+      "cgnat": {
+        "name": "CGNAT"
+      }
+    },
+    "sensor": {
+      "rx": {
+        "name": "Fiber received signal"
+      },
+      "tx": {
+        "name": "Fiber sent signal"
+      },
+      "temperatura": {
+        "name": "Optical temperature"
+      },
+      "tensao": {
+        "name": "Optical voltage"
+      },
+      "corrente": {
+        "name": "Laser current"
+      },
+      "ipv4": {
+        "name": "External IPv4"
+      },
+      "ipv6": {
+        "name": "External IPv6"
+      },
+      "ligado_desde": {
+        "name": "Up since"
+      },
+      "aparelhos": {
+        "name": "Connected devices"
+      },
+      "aparelhos_cabo": {
+        "name": "Wired devices"
+      },
+      "aparelhos_24": {
+        "name": "2.4 GHz devices"
+      },
+      "aparelhos_5": {
+        "name": "5 GHz devices"
+      },
+      "coleta": {
+        "name": "Polling",
+        "state": {
+          "ativa": "Active",
+          "pausada": "Paused"
+        }
+      },
+      "sinal_aparelho": {
+        "name": "{aparelho} signal"
+      }
+    }
+  },
+  "exceptions": {
+    "senha_recusada": {
+      "message": "The modem refused the username or password."
+    },
+    "falha_leitura": {
+      "message": "Could not read the modem: {erro}"
+    },
+    "modem_ocupado": {
+      "message": "The modem is in use or locked sign-in. Retrying in 10 minutes."
+    }
+  }
+}
